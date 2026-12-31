@@ -1,4 +1,4 @@
-from django.test import override_settings, TestCase
+from django.test import TestCase, override_settings
 from django.urls import path
 from django_filters.rest_framework import DjangoFilterBackend, FilterSet
 from rest_framework import filters

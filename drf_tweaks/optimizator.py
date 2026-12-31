@@ -1,7 +1,6 @@
 import logging
 
 from django.db.models.fields import related_descriptors
-
 from rest_framework.serializers import (
     BaseSerializer,
     ListSerializer,
@@ -12,8 +11,8 @@ from rest_framework.serializers import (
     SerializerMethodField,
 )
 
-from .serializers import filter_fields
 from .fields import AsymetricRelatedField
+from .serializers import filter_fields
 
 _logger = logging.getLogger(__name__)
 

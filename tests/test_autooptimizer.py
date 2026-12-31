@@ -1,8 +1,9 @@
 from unittest.mock import MagicMock
 
+import pytest
+
 from django.db.models.fields import related_descriptors
 
-import pytest
 from rest_framework.serializers import (
     ListSerializer,
     ManyRelatedField,
@@ -20,6 +21,7 @@ from drf_tweaks.optimizator import (
     SimpleSerializerAutoOptimizer,
     SourceSerializerAutoOptimizer,
 )
+
 # from api.commons.serializers import AsymetricRelatedField
 
 

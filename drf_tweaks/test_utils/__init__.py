@@ -1,12 +1,13 @@
 from contextlib import contextmanager
+
 from drf_tweaks.test_utils.lock_limiter import (
-    query_lock_limiter,
     WouldSelectMultipleTablesForUpdate,
+    query_lock_limiter,
 )
 from drf_tweaks.test_utils.query_counter import (
-    query_counter,
     TestQueryCounter,
     TooManySQLQueriesException,
+    query_counter,
 )
 from rest_framework.test import APIClient, APITestCase
 

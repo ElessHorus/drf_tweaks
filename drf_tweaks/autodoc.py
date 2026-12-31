@@ -15,8 +15,9 @@ you can also override autodoc classess
 @autodoc(classess=[PaginationAutodoc])
 """
 
-from django.conf import settings
 from functools import wraps
+
+from django.conf import settings
 from rest_framework.settings import import_from_string
 
 
